@@ -1,3 +1,4 @@
+---
 - create:
     - ~/.config
     - ~/.config/zsh
@@ -17,12 +18,13 @@
     ~/.config/zsh/functions/init.zsh: configs/zsh/functions/_init.zsh
     ~/.config/zsh/functions/kubectl.zsh: configs/zsh/functions/_kubectl.zsh
     ~/.config/zsh/functions/navigation.zsh: configs/zsh/functions/_navigation.zsh
+    ~/.config/zsh/functions/renovate.zsh: configs/zsh/functions/_renovate.zsh
     ~/.config/zsh/wsl.zsh:
-        if: 'uname -a | grep -q "WSL2"'
-        path: configs/zsh/_wsl.zsh
+      if: 'uname -a | grep -q "WSL2"'
+      path: configs/zsh/_wsl.zsh
     ~/.config/zsh/mac.zsh:
-        if: '[ `uname` = "Darwin" ]'
-        path: configs/zsh/_mac.zsh
+      if: '[ `uname` = "Darwin" ]'
+      path: configs/zsh/_mac.zsh
     # starship
     ~/.config/starship.toml: configs/zsh/starship.toml
     ~/.config/zsh/starship.zsh: configs/zsh/_starship.zsh

@@ -21,3 +21,4 @@ command_exists() {
 [ -f ~/.config/zsh/functions/init.zsh ] && source ~/.config/zsh/functions/init.zsh
 [ -f ~/.config/zsh/functions/github.zsh ] && source ~/.config/zsh/functions/github.zsh
 [ -f ~/.config/zsh/functions/navigation.zsh ] && source ~/.config/zsh/functions/navigation.zsh
+[ -f ~/.config/zsh/functions/renovate.zsh ] && source ~/.config/zsh/functions/renovate.zsh
