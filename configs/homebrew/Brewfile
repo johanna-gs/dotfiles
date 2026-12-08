@@ -35,6 +35,7 @@ brew "ripgrep" # modern replacement for 'grep'
 # git (mainly for updates)
 brew "git"
 brew "pre-commit"
+brew "renovate"
 
 # Oracle Cloud Infrastructure
 brew "oci-cli"
