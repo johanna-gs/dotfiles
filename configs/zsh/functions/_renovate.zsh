@@ -39,4 +39,4 @@ renovate-dry-run() (
   command renovate --platform=local --dry-run=lookup --onboarding=false
 )
 
-alias rdr=renovate-dry-drun
+alias rdr=renovate-dry-run
