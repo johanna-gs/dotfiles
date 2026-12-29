@@ -98,8 +98,8 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 
 if [ -d ~/.shrc.d ]; then
-    for file in ~/.shrc.d/*sh; do
-      if [[ -r "$file" ]] && [[ "$file" =~ \.(sh|bash)$ ]]; then
+    for file in ~/.shrc.d/*.(sh|zsh)(N); do
+      if [[ -f "$file" && -r "$file" ]]; then
         source "$file"
       fi
     done
