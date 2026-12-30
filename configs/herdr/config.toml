@@ -1,0 +1,18 @@
+onboarding = false
+
+[keys]
+new_workspace = ["prefix+shift+n", "ctrl+n"]
+close_workspace = ["prefix+shift+d", "ctrl+alt+w"]
+previous_tab = ["prefix+l", "ctrl+alt+p", "ctrl+shift+tab"]
+next_tab = ["prefix+n", "ctrl+alt+n", "ctrl+alt+t", "ctrl+tab"]
+new_tab = ["prefix+c", "alt+t"]
+switch_tab = ["prefix+1..9", "ctrl+1..9"]
+goto = ["prefix+g", "ctrl+shift+a"]
+toggle_sidebar = ["prefix+b", "alt+1"]
+focus_pane_left = ["prefix+h", "alt+left"]
+focus_pane_down = ["prefix+j", "alt+down"]
+focus_pane_up = ["prefix+k", "alt+up"]
+focus_pane_right = "alt+right"
+split_vertical = ["prefix+v", "ctrl+alt+d", "ctrl+shift+t"]
+split_horizontal = ["prefix+minus", "ctrl+alt+shift+d", "ctrl+t"]
+close_pane = ["prefix+x", "ctrl+w"]

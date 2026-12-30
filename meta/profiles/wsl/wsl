@@ -2,4 +2,5 @@ apt
 brew
 zsh
 starship
+herdr
 docker
